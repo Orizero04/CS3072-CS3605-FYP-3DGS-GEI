@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-38c02dd9d15285e95cac.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "GS_Pipeline_Tool",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "GS_Pipeline_Tool::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GS_Pipeline_Tool-Debug-56069a18d155fca93f4d.json",
+					"name" : "GS_Pipeline_Tool",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GS_Pipeline_Tool_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GS_Pipeline_Tool_autogen-Debug-1996c44668f6eaa89fc8.json",
+					"name" : "GS_Pipeline_Tool_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GS_Pipeline_Tool_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GS_Pipeline_Tool_autogen_timestamp_deps-Debug-4e161e86f16ae62d5583.json",
+					"name" : "GS_Pipeline_Tool_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "P:/uni/FYP_3DGS/QT/Frontend/GS_Pipeline_Tool/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug",
+		"source" : "P:/uni/FYP_3DGS/QT/Frontend/GS_Pipeline_Tool"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

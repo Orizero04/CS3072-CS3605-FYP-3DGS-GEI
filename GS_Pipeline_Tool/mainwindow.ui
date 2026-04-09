@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>672</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_2">
+    <item>
+     <widget class="QLabel" name="FselInput">
+      <property name="text">
+       <string>Images Folder</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="imagesPathEdit"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="browseImagesBtn">
+      <property name="text">
+       <string>Browse Images</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="FselOutput">
+      <property name="text">
+       <string>Output Folder</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="outputPathEdit"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="browseOutputBtn">
+      <property name="text">
+       <string>Browse Output</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QComboBox" name="engineCombo">
+      <item>
+       <property name="text">
+        <string>Unity</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Unreal</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="runSfmBtn">
+      <property name="text">
+       <string>Compute Camera Position</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="trainGSBtn">
+      <property name="text">
+       <string>Train 3DGS</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="Valitteration">
+      <property name="text">
+       <string>Itteration value</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QSpinBox" name="iterationsSpinBox">
+      <property name="minimum">
+       <number>100</number>
+      </property>
+      <property name="maximum">
+       <number>30000</number>
+      </property>
+      <property name="value">
+       <number>2500</number>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="ValResolution">
+      <property name="text">
+       <string>Resolution Value</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QSpinBox" name="resolutionSpinBox">
+      <property name="minimum">
+       <number>1</number>
+      </property>
+      <property name="maximum">
+       <number>16</number>
+      </property>
+      <property name="value">
+       <number>4</number>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="debugCheckBox">
+      <property name="text">
+       <string>Debug Mode (Fast Preview)</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="exportBtn">
+      <property name="text">
+       <string>Export</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPlainTextEdit" name="logWindow"/>
+    </item>
+    <item>
+     <widget class="QProgressBar" name="progressBar">
+      <property name="value">
+       <number>0</number>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>672</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
